@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+coverage
+.git
+.gitignore
+.vscode
+.idea
+*.md
+playwright-report
+test-results
+e2e/screenshots
